@@ -1,0 +1,6 @@
+@ActividadS3_HostAddress = http://localhost:5234
+
+GET {{ActividadS3_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
